@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개인정보처리방침 - 우리집 내진 체크</title>
+<style>
+  body { font-family: system-ui, "Malgun Gothic", sans-serif; max-width: 720px; margin: 0 auto; padding: 40px 20px; color: #222; line-height: 1.6; }
+  h1 { margin-bottom: 0; }
+  .sub { color: #666; margin-top: 4px; }
+  h2 { border-bottom: 1px solid #ddd; padding-bottom: 4px; margin-top: 36px; }
+  table { border-collapse: collapse; }
+  td { padding: 4px 16px 4px 0; vertical-align: top; }
+  td:first-child { color: #666; white-space: nowrap; }
+  footer { margin-top: 48px; color: #888; font-size: 0.9em; }
+</style>
+</head>
+<body>
+<h1>개인정보처리방침</h1>
+<p class="sub">우리집 내진 체크 (com.dblife.quakehome) · DB Life(다복물산)</p>
+
+<p>DB Life(다복물산, 이하 "당사")는 우리집 내진 체크 앱(이하 "앱")과 관련하여 이용자의 정보를 다음과 같이 처리합니다. 시행일은 2026년 12월 16일입니다.</p>
+
+<h2>1. 처리하는 정보</h2>
+<p>앱에는 계정과 로그인이 없으며, 기기에 저장하는 정보도 없습니다. 결과 카드를 공유할 때에만 결과 카드 이미지를 앱 캐시에 임시로 저장한 뒤 시스템 공유창으로 넘깁니다.</p>
+<p>건물을 조회하기 위해 이용자가 입력한 주소 검색어와 이용자가 선택한 건물의 행정코드·지번이 당사 중계 서버로 전송됩니다. 자세한 내용은 아래 2항을 참고하십시오.</p>
+<p><em>English summary:</em> The app has no accounts or login and stores no information on your device. Only when you share, the result card image is temporarily saved in the app cache and handed to the system share sheet. The address search text you enter and the administrative code and lot number of the building you select are sent to our relay server (see section 2).</p>
+
+<h2>2. 외부 전송과 제3자</h2>
+<p>이용자가 입력한 주소 검색어와 선택한 건물의 행정코드·지번은 당사 중계 서버(Cloudflare Workers)로 전송됩니다. 서버는 이를 행정안전부 도로명주소 API와 국토교통부 건축물대장 API(공공데이터포털)로 전달하고, 받은 결과를 앱에 돌려줍니다.</p>
+<p>서버는 응답 속도를 위해 조회 결과를 최대 24시간 캐시합니다. 이 캐시는 이용자 식별 정보와 연결하지 않으며, 서버는 별도의 로그를 저장하지 않습니다. 통신 과정에서 Cloudflare가 접속 IP 등 기술 정보를 처리할 수 있습니다.</p>
+<p>앱은 웹폰트를 jsDelivr CDN에서 불러옵니다.</p>
+<p>앱은 광고를 위해 Google AdMob(배너·보상형)을 사용합니다. AdMob은 광고 ID, 기기 정보, IP 등을 수집해 광고 제공과 측정에 사용할 수 있습니다. 자세한 내용은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>(https://policies.google.com/privacy)을 확인하십시오. 기기 설정에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</p>
+<p>앱은 분석·크래시 도구를 사용하지 않습니다.</p>
+<p><em>English summary:</em> The address search text and the selected building's administrative code and lot number are sent to our relay server (Cloudflare Workers), which forwards them to the Ministry of the Interior and Safety road-name address API and the Ministry of Land, Infrastructure and Transport building register API (Public Data Portal) and returns the results. The server caches lookup results for up to 24 hours for speed, does not link them to any user-identifying information, and stores no separate logs. Cloudflare may process technical information such as your IP address in transit. Web fonts are loaded from the jsDelivr CDN. The app uses Google AdMob (banner and rewarded ads); AdMob may collect advertising ID, device information, IP address, etc. to serve and measure ads. See Google's Privacy Policy at https://policies.google.com/privacy. You can reset or delete your advertising ID in device settings. The app uses no analytics or crash-reporting tools.</p>
+
+<h2>3. 권한</h2>
+<ul>
+  <li>인터넷: 주소·건축물대장 조회, 웹폰트 로딩, 광고 표시를 위해 사용합니다.</li>
+</ul>
+<p>앱이 사용하는 권한은 인터넷 하나뿐입니다.</p>
+<p><em>English summary:</em> The only permission is Internet, used for address and building register lookups, loading web fonts, and showing ads.</p>
+
+<h2>4. 보관과 삭제</h2>
+<p>앱은 기기에 남는 정보가 없습니다. 공유용 결과 카드 이미지는 앱 캐시에 임시로 저장되며, 앱을 삭제하면 캐시도 함께 지워집니다. 중계 서버의 조회 결과 캐시는 최대 24시간 보관되며 이용자 식별 정보와 연결되지 않습니다.</p>
+<p><em>English summary:</em> Nothing persists on your device. The share card image is kept temporarily in the app cache, which is cleared when you uninstall the app. The server's lookup cache is kept for up to 24 hours and is not linked to any user-identifying information.</p>
+
+<h2>5. 아동</h2>
+<p>앱에는 계정이 없으며 당사는 이용자를 식별하는 정보를 수집하지 않습니다. 광고와 관련한 정보 처리는 Google AdMob의 정책을 따릅니다.</p>
+<p><em>English summary:</em> The app has no accounts and we do not collect information that identifies users, including children. Ad-related processing follows Google AdMob's policies.</p>
+
+<h2>6. 이용자 권리</h2>
+<p>당사는 기기에 정보를 저장하지 않고 이용자 식별 정보를 보관하지 않으므로, 별도로 열람·수정·삭제할 개인정보가 없습니다. 광고 ID는 기기 설정에서 언제든 재설정하거나 삭제할 수 있습니다. 문의 사항은 아래 연락처로 보내 주십시오.</p>
+<p><em>English summary:</em> Because we store nothing on your device and keep no user-identifying information, there is no personal data for you to access, correct, or delete with us. You can reset or delete your advertising ID anytime in device settings. Contact us below with any questions.</p>
+
+<h2>7. 개인정보 보호책임자·문의</h2>
+<table>
+  <tr><td>상호</td><td>다복물산 (DB Life)</td></tr>
+  <tr><td>대표</td><td>윤민석 (Minseok Yoon)</td></tr>
+  <tr><td>이메일</td><td><a href="mailto:dblife2236@gmail.com">dblife2236@gmail.com</a></td></tr>
+  <tr><td>주소</td><td>서울특별시 송파구 동남로 126 4층 4082호, 05804</td></tr>
+</table>
+<p>개인정보 처리와 관련한 문의는 위 이메일로 보내 주십시오.</p>
+<p><em>English summary:</em> Contact DB Life (다복물산), representative Minseok Yoon, at dblife2236@gmail.com — 4082, 126 Dongnam-ro, Songpa-gu, Seoul 05804, Republic of Korea.</p>
+
+<h2>8. 변경 고지</h2>
+<p>이 방침이 변경되면 이 페이지에 변경 내용과 시행일을 게시합니다. 현재 방침의 시행일은 2026년 12월 16일입니다.</p>
+<p><em>English summary:</em> Changes to this policy will be posted on this page with a new effective date. The current version is effective December 16, 2026.</p>
+
+<p><a href="../">DB Life 홈</a></p>
+</body>
+</html>
